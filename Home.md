@@ -4,5 +4,5 @@ Quecto is a universal, open-source solution that lets you create your own link s
 - Customizable
 - Utilisable dès maintenant, hébergé sur [Quecto](https://s.oriondev.fr).
 
-Table of contents
-sdqfsdfsdffsddfs
+## Table of contents
+- Installation
